@@ -1,0 +1,18 @@
+{
+  "server": {
+    "port": 12345,
+    "buffer_size": 4096,
+    "poll_timeout_ms": 1000
+  },
+  "game": {
+    "round_duration": 180,
+    "dictionary_path": "include/slowa.txt",
+    "disconnected_player_timeout_seconds": 3600,
+    "letter_generation": {
+      "min_words_sample": 8,
+      "max_words_sample": 12,
+      "min_letters_count": 9,
+      "max_letters_count": 10
+    }
+  }
+}
